@@ -10,9 +10,15 @@ Daniel Fernández Bernardino
 German Díaz González
 
 # Acuerdo en el Reparto de trabajo adoptados para la próxima sesión: 
+Modificación documentación y modelo del dominio para la inserción de un superusuario.
+Revisión de la deuda técnica.
 
 
 # Revisión de estado de tareas en reuniones anteriores: 
-
+Revisión de la correcta realización de los Pull Request.
+Revisión de dudas generales respecto a apartados concretos de la documentación.
 
 # Breve descripción decisiones tomadas:
+Creación de diagramas de secuencia para distintos puntos de vista del problema.
+Añadir Docker como restricción técnica provisionalmente.
+Creación de los Pods individuales.
