@@ -2,12 +2,12 @@
 22/02/2022
 
 # Lista de participantes:
-Luis Manuel González Baizán
-Álvaro García Peña
-Mateo García Subirán
-María Fernández Rojo
-Daniel Fernández Bernardino
-German Díaz González
+- Luis Manuel González Baizán
+- Álvaro García Peña
+- Mateo García Subirán
+- María Fernández Rojo
+- Daniel Fernández Bernardino
+- Germán Díaz González
 
 # Acuerdo en el Reparto de trabajo adoptados para la próxima sesión: 
 Modificación documentación y modelo del dominio para la inserción de un superusuario.
