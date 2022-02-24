@@ -2,12 +2,12 @@
 11/02/2022
 
 # Lista de participantes:
-Luis Manuel González Baizán
-Álvaro García Peña
-Mateo García Subirán
-María Fernández Rojo
-Daniel Fernández Bernardino
-German Díaz González
+- Luis Manuel González Baizán
+- Álvaro García Peña
+- Mateo García Subirán
+- María Fernández Rojo
+- Daniel Fernández Bernardino
+- Germán Díaz González
 
 # Acuerdo en el Reparto de trabajo adoptados para la próxima sesión: 
 Acordamos la creación de la rama develop (https://github.com/Arquisoft/dede_es6c/issues/6#issue-1133360824) y seguir investigando sobre las herramientas a usar en la aplicación: TypeScript (https://github.com/Arquisoft/dede_es6c/issues/2#issue-1130344629), React (https://github.com/Arquisoft/dede_es6c/issues/4#issue-1132241283) y Solid (https://github.com/Arquisoft/dede_es6c/issues/5#issue-1132243886).
