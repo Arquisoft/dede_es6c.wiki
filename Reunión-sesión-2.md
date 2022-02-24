@@ -17,6 +17,7 @@ Revisamos el contenido del README y pusimos en común lo investigado sobre las h
 
 # Breve descripción decisiones tomadas:
 Nos hemos replanteado la decisión de trabajar en el proyecto individualmente con un fork en el repositorio de cada uno de los integrantes del equipo. Hemos decidido que es probable que nos traiga problemas en el futuro, por tanto procederemos a trabajar directamente sobre el proyecto en Arquisoft.
+Hemos decidido realizar la documentación del proyecto en ingles, ya que aunque nos resulte una dificultad adicional, le da una mayor profesionalidad a nuestro proyecto.
 Revisar los ejemplos de la web de arc42 para la realización de la documentación (en concreto el de la tienda de bicicletas).
 Comenzar con la documentación, puntos a realizar:
 1. Introduction and Goals
