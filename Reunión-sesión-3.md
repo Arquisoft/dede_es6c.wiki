@@ -2,12 +2,12 @@
 18/02/2022
 
 # Lista de participantes:
-Luis Manuel González Baizán
-Álvaro García Peña
-Mateo García Subirán
-María Fernández Rojo
-Daniel Fernández Bernardino
-German Díaz González
+- Luis Manuel González Baizán
+- Álvaro García Peña
+- Mateo García Subirán
+- María Fernández Rojo
+- Daniel Fernández Bernardino
+- Germán Díaz González
 
 # Acuerdo en el Reparto de trabajo adoptados para la próxima sesión: 
 Terminar los bloques de documentación correspondientes a la documentación inicial del proyecto. Continuidad con el estudio de las nuevas tecnologías utilizadas en el proyecto.
