@@ -16,8 +16,8 @@ En el apartado de MongoDB vamos a crear la base de datos que tendrá disponible 
 En el apartado de Express crearemos los primeros métodos para la transferencia de datos al front-end.
 
 # Revisión de estado de tareas en reuniones anteriores:
--Todas las cuentas pod fueron creadas [issue 29](https://github.com/Arquisoft/dede_es6c/issues/29#issue-1147071580)
--Se actualizaron partes de la documentación.
+- Todas las cuentas pod fueron creadas [issue 29](https://github.com/Arquisoft/dede_es6c/issues/29#issue-1147071580)
+- Se actualizaron partes de la documentación.
 
 # Breve descripción decisiones tomadas:
 Quedamos de acuerdo en que partes se iban a desarrollar en esta segunda entrega. Además se decidió usar MongoDB en su versión web por motivos de simplicidad.
