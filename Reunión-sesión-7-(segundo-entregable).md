@@ -7,7 +7,6 @@
 - Mateo García Subirán
 - María Fernández Rojo
 - Daniel Fernández Bernardino
-- Germán Díaz González
 
 # Acuerdo en el Reparto de trabajo adoptados para la próxima sesión: 
 Cada uno debe corregir los posibles errores encontrados en su parte del proyecto que le tocó implementar. Además, debe actualizarse la documentación y debe implementarse funcionalidad que quedó pendiente:
