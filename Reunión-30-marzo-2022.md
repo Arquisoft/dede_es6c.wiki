@@ -9,7 +9,9 @@
 - Germán Díaz González
 
 # Acuerdo en el Reparto de trabajo adoptados para la próxima sesión:
-
+- Despliegue de la aplicación (https://github.com/Arquisoft/dede_es6c/issues/109#issue-1180570257): Álvaro
+- Funcionalidad de compra y pedidos (https://github.com/Arquisoft/dede_es6c/issues/114#issue-1186804718): Mateo, Daniel y María
+- Desarrollo de tests: Luis Manuel, Germán
 
 # Revisión de estado de tareas en reuniones anteriores:
 El carrito de la compra y el historial están operativos en la aplicación, se ha avanzado en el despliegue de la aplicación y se ha mejorado el código, quitando elementos que no tenían utilidad alguna.
