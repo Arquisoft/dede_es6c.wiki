@@ -10,7 +10,12 @@
 - Germán Díaz González
 
 # Acuerdo en el Reparto de trabajo adoptados para la próxima sesión:
-Seguir informándose sobre los sistemas a utilizar.
+Seguir informándose sobre los sistemas a utilizar:
+- TypeScript (https://github.com/Arquisoft/dede_es6c/issues/2#issue-1130344629)
+- React (https://github.com/Arquisoft/dede_es6c/issues/4#issue-1132241283)
+- Solid (https://github.com/Arquisoft/dede_es6c/issues/5#issue-1132243886)
+- MongoDB (https://github.com/Arquisoft/dede_es6c/issues/9#issue-1138969465)
+- Express (https://github.com/Arquisoft/dede_es6c/issues/10#issue-1138979748)
 
 # Revisión de estado de tareas en reuniones anteriores:
 Cada integrante del grupo realizó su parte de la documentación, se hizo el pull request a la rama master y se hizo el build correspondiente.
