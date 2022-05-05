@@ -11,9 +11,9 @@
 
 # Acuerdo en el Reparto de trabajo adoptados para la próxima sesión:
 Decidimos comenzar ya con el desarrollo de la aplicación en su funcionalidad básica. 
-En el apartado de react crearemos una barra de navegación, con una vista de home y otra de productos. El historial y el carrito serán visibles en la aplicación pero no tendrán funcionalidad y comenzaremos con la integración del inicio de sesión de los pod.
-En el apartado de MongoDB vamos a crear la base de datos que tendrá disponible una lista de productos de prueba y se conectara con la aplicación.
-En el apartado de Express crearemos los primeros métodos para la transferencia de datos al front-end.
+En el apartado de react crearemos una barra de navegación (https://github.com/Arquisoft/dede_es6c/issues/95), con una vista de home (https://github.com/Arquisoft/dede_es6c/issues/85) y otra de productos (https://github.com/Arquisoft/dede_es6c/issues/80). El historial y el carrito (https://github.com/Arquisoft/dede_es6c/issues/86) serán visibles en la aplicación pero no tendrán funcionalidad y comenzaremos con la integración del inicio de sesión de los pod (https://github.com/Arquisoft/dede_es6c/issues/96).
+En el apartado de MongoDB vamos a crear la base de datos (https://github.com/Arquisoft/dede_es6c/issues/72) que tendrá disponible una lista de productos de prueba y se conectara con la aplicación (https://github.com/Arquisoft/dede_es6c/issues/74).
+En el apartado de Express crearemos los primeros métodos para la transferencia de datos al front-end (https://github.com/Arquisoft/dede_es6c/issues/79).
 
 # Revisión de estado de tareas en reuniones anteriores:
 - Todas las cuentas pod fueron creadas: [issue 29](https://github.com/Arquisoft/dede_es6c/issues/29#issue-1147071580)
