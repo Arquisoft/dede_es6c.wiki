@@ -10,9 +10,8 @@
 - Germán Díaz González
 
 # Acuerdo en el Reparto de trabajo adoptados para la próxima sesión: 
-Modificación documentación y modelo del dominio para la inserción de un superusuario.
+Modificación documentación (https://github.com/Arquisoft/dede_es6c/issues/19) y modelo del dominio para la inserción de un superusuario (https://github.com/Arquisoft/dede_es6c/issues/25#issue-1144746366).
 Revisión de la deuda técnica.
-
 
 # Revisión de estado de tareas en reuniones anteriores: 
 Revisión de la correcta realización de los Pull Request.
