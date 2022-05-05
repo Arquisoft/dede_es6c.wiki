@@ -10,7 +10,7 @@
 - Germán Díaz González
 
 # Acuerdo en el Reparto de trabajo adoptados para la próxima sesión: 
-Cada uno tendría que corregir los errores que hay en cada parte de la documentación que tuvo que hacer.
+Cada uno tendría que corregir los errores que hay en cada parte de la documentación que tuvo que hacer (https://github.com/Arquisoft/dede_es6c/issues/19#issue-1142742713).
 
 # Revisión de estado de tareas en reuniones anteriores: 
 La documentación inicial del proyecto estaría hecha. Mayormente, acabó bien hecha, salvo por algunos matices que habría que solucionar a posteriori. 
