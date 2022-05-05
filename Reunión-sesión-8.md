@@ -9,7 +9,7 @@
 - German Díaz González
 
 # Acuerdo en el Reparto de trabajo adoptados para la próxima sesión: 
-Finalizar la funcionalidad del carrito y del botón de logout.
+Finalizar la funcionalidad del carrito (https://github.com/Arquisoft/dede_es6c/issues/86) y del botón de logout (https://github.com/Arquisoft/dede_es6c/issues/106).
 
 # Revisión de estado de tareas en reuniones anteriores: 
 Los cambios esperados en la documentación fueron realizados.
